@@ -320,7 +320,7 @@ int8_t basic_goto(char* argument){
         }
     }
     
-    Serial.println(F("Line number do not exist"));
+    Serial.println(F("Line number does not exist"));
     return -1;
 }
 

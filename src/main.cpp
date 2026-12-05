@@ -39,7 +39,7 @@ void commands(){
       Serial.print("runs BASIC");
     }
     else{
-      Serial.print(F("Commands: gpio_out gpio_in task3 task4 clear -- For further explanations --> help your_command "));
+      Serial.print(F("Commands: gpio_out gpio_in clear basic -- For further explanations --> help your_command "));
     } 
   }
   else if(strcmp(cmd,"gpio_in") == 0){
